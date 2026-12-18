@@ -1,0 +1,53 @@
+# =========================
+# Credenciales y configuración local
+# =========================
+config/config.php
+.env
+.env.*
+!.env.example
+
+# =========================
+# Copias de la base de datos
+# (schema.sql y seed.sql SÍ se suben)
+# =========================
+database/backups/
+*.dump
+backup*.sql
+
+# =========================
+# Dependencias (si algún día usas Composer o npm)
+# =========================
+vendor/
+node_modules/
+
+# =========================
+# Logs y archivos temporales
+# =========================
+*.log
+logs/
+tmp/
+*.tmp
+*.swp
+*~
+
+# =========================
+# Archivos subidos por usuarios (si los hay en el futuro)
+# =========================
+public/uploads/
+
+# =========================
+# Editores e IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Apuntes personales (quita esta línea si quieres subirlos)
+# =========================
+apuntes/
